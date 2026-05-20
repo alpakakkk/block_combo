@@ -82,44 +82,58 @@ block_combo_game/
 ├── board.py       # Board logic and line clearing
 ├── game.py        # Main game logic, menu, modes, scoring
 └── README.md      # Project documentation
+```
 
-How to Install
+## How to Install
 
 First, install Python on your computer.
 
 Then install Pygame or pygame-ce:
 
+```text
 pip install pygame
+```
 
 If Pygame does not install correctly on macOS, use:
 
+```text
 pip install pygame-ce
-How to Run the Game
+```
+
+## How to Run the Game
 
 Open the project folder in terminal:
 
+```text
 cd block_combo_game
+```
 
 Run the game:
 
+```text
 python main.py
+```
 
 On macOS, you may need to use:
 
+```text
 python3 main.py
+```
 
-Controls
+## Controls
 
-Key / Action	Function
-Mouse click	Select and place blocks
-1	Start Classic Mode
-2	Start Combo Survival Mode
-3	Start Limited Moves Mode
-Enter	Start Classic Mode
-R	Restart current mode
-ESC	Return to menu
-F11	Toggle fullscreen mode
-Game Rules
+| Key / Action | Function |
+|---|---:|
+| Mouse click | Select and place blocks |
+| 1	| Start Classic Mode |
+| 2	| Start Combo Survival Mode |
+| 3	| Start Limited Moves Mode |
+| Enter	| Start Classic Mode |
+| R	| Restart current mode |
+| ESC | Return to menu |
+| N	| Toggle fullscreen mode |
+
+### Game Rules
 The player selects one of the three available figures.
 The player places the selected figure on the 8x8 board.
 A figure can only be placed if all its cells fit inside empty board cells.
